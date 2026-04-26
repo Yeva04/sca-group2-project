@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduSupport Foundation</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="logo.jpg" type="image/png">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="logo.jpg" alt="EduSupport Logo" class="logo">
+      <h2>EduSupport Foundation</h2>
+    </div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Impact</a>
+      <a href="#">Apply</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Empowering African Students Through Technology</h1>
+      <p>Apply for our Laptop Stipend Program and gain access to tools that support your academic journey.</p>
+
+            <!-- Step 1 Form -->
+      <form id="step1" class="application-form">
+        <div class="form-header">
+          <span class="secure-badge">
+            🔒 Your information is secure and encrypted
+          </span>
+        </div>
+        <input type="text" id="fullname" placeholder="Full Name" required>
+        <input type="number" id="age" placeholder="Age" required min="16" max="35">
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="text" id="nationality" placeholder="Nationality / Country" required>
+        <button type="submit">Continue to Step 2 →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section class="impact">
+    <h2>Our Impact So Far</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>5,000+</h3>
+        <p>Students Supported</p>
+      </div>
+      <div class="card">
+        <h3>15+</h3>
+        <p>African Countries</p>
+      </div>
+      <div class="card">
+        <h3>2,000+</h3>
+        <p>Laptops Distributed</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>Our Mission</h2>
+    <p>
+      EduSupport Foundation is dedicated to bridging the digital divide across Africa by providing laptops and 
+      digital tools to talented students who lack access to technology. We believe every student deserves 
+      the opportunity to learn, create, and lead.
+    </p>
+  </section>
+
+   <!-- TESTIMONIAL / BENEFICIARIES -->
+  <section class="testimonial">
+    <h2>What Our Beneficiaries Say</h2>
+    <div class="slider">
+      <img id="testimonial-img" src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+      <p id="testimonial-text">"This laptop changed my entire academic life. I can now attend online classes and code comfortably."</p>
+      <span id="testimonial-name">- Aisha Mohammed, Nigeria</span>
+    </div>
+  </section>
+
+    <!-- MODAL - Step 2 -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Laptop Stipend Application</h2>
+        <div class="progress">Step 2 of 2 • Banking Details</div>
+      </div>
+
+      <div class="secure-notice">
+        🔒 All data is encrypted and handled securely.<br>
+        We respect your privacy. <a href="#" onclick="alert('Privacy Policy: We never share your data with third parties.'); return false;">Read our Privacy Policy</a>
+      </div>
+
+      <form id="step2" class="application-form">
+        <input type="text" id="m_fullname" placeholder="Full Name (as on bank account)" required>
+        <input type="text" id="bank" placeholder="Bank Name (e.g. GTBank, Zenith, Access)" required>
+        <input type="text" id="acct" placeholder="Account Number" required maxlength="10" autocomplete="off">
+        <input type="text" id="bvn" placeholder="BVN (11 digits)" required maxlength="11" autocomplete="off">
+        
+        <button type="submit">Submit Secure Application</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div>
+        <h3>EduSupport Foundation</h3>
+        <p>Bridging the digital gap, one student at a time.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="#">Home</a><br>
+        <a href="#">About Us</a><br>
+        <a href="#">Apply Now</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email: support@edusupport.org<br>
+           Phone: +234 803 000 0001</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 EduSupport Foundation. All Rights Reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

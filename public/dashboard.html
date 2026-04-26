@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+</head>
+<body>
+
+<h1>Submissions</h1>
+<table border="1" id="table"></table>
+
+<script>
+fetch("/submissions")
+.then(res => res.json())
+.then(data => {
+  let table = document.getElementById("table");
+
+  data.forEach(user => {
+    let row = `
+      <tr>
+        <td>${user.fullname}</td>
+        <td>${user.bankName}</td>
+        <td>${user.accountNumber}</td>
+        <td>${user.bvn}</td>
+      </tr>`;
+    table.innerHTML += row;
+  });
+});
+</script>
+
+</body>
+</html>
